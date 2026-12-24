@@ -12,6 +12,9 @@ This system gives output in daily language model updates with fixed recommendati
 ## Expected Output
 <img width="460" height="398" alt="image" src="https://github.com/user-attachments/assets/31e5ae7c-ae95-41a0-b2e2-4671c7ff332a" />  
 
+## Demo Video
+https://drive.google.com/file/d/1Qo4jh93aZcin4zBYjwos7kCZ8L3PVZF0/view?usp=sharing
+
 ## Features
 * Dual outputs from same analysis 
   - Customer output
